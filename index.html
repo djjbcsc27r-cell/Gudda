@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Gudda</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f8d7e8, #fff5dc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  width: 85%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+h1 {
+  color: #d94f7d;
+}
+
+p {
+  color: #555;
+  font-size: 17px;
+}
+
+button {
+  background: #d94f7d;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  margin: 8px;
+  border-radius: 20px;
+  font-size: 15px;
+}
+
+#message {
+  display: none;
+  margin-top: 20px;
+  color: #444;
+}
+
+img {
+  width: 200px;
+  border-radius: 20px;
+  margin-top: 15px;
+}
+
+input {
+  margin-top: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>For Gudda</h1>
+
+<p>I made something special for you.</p>
+
+<input type="file" accept="image/*" onchange="showPhoto(event)">
+
+<img id="photo" style="display:none;">
+
+<br>
+
+<button onclick="openMessage(1)">My Apology</button>
+<button onclick="openMessage(2)">My Feelings</button>
+<button onclick="openMessage(3)">Our Memories</button>
+
+<div id="message"></div>
+
+</div>
+
+
+<script>
+
+function openMessage(number){
+
+let text="";
+
+if(number==1){
+text="I didn't make this website to force you to forgive me.
+
+I made it because there were things I wanted to say, gudde maine kiya glt mai maine glti kri waha bethke shayaf mai agle 5 min me khud uth jati agar mishika na ati tab tk par mai prove nahi kr payi. is website se kuch prove nahi hoga mai janti hu na hi ye prove hoga ki maine tujhe kitna ganda treat kiya uska kya jiustification hai par mai ye bolna chahti hu ki mai jar field ka har efforts physical mental emotional jo bhi is duniya me bana hai sanyam tu meri duniya tha tu hai tu thega maine kra fuck up shyd han milega mujhe karma mere purane trauma ko re live krke kyuki us din bhi mai aise hi chillati teh gyi thi ki papa kuch nahi hua tha, par papa ne bhi kaha tha ki kuch hua ho na hua ho uska hath kabdje pe rkhnna glt tha. aaj tu shyd papa ki jagah hai , side me bethna bhi glt tha. par utna nahi jitna dikha. is galti ko maaf krane ke liye mai har hadd tk chali jaungi kyuki agar tu meri zindagi se gaya sanyam mai zinda mar jaungi merko saans nahi aayega tujhe nahi hoga merpe trust ab mai justificatuon nahi dungi ki maine trust nahi toda tumne toda, you muhht hate kishika as well uske sath jaana shyd ab truama ban jaye , par mai puri jaan laga sungi is damage ko thik krne me. maine toda tujhe, gudde ko toda, chahe jaise bhi hua ho maine toda tujhe apni bakwas ghatoya randi mental health ke behaviour se aur shyd mera karma terse bhi bada ho, par iska paschyataap krne me mai puri zindagi laga dungi. shyd julys meri kismat me kabhi ache the nahi picha saal bhi aur ye saal bhi bas dono ke roles reverse hogye. par ek last bat clear krunga maine kaii ldke ko nahi chua na baat kri na situationship chlai na follow kra na dekha. mera interaction bhi galat tha jiske pashchyatap me mai jaan laga dungi. nahi thi ye choti baat na hogi. gudiya mat maan, insaan maan ke unblcok rkhle gudde.";
+}
+
+if(number==2){
+text="Mai tho chutiya, maine sab khrb kra shyd tu nahi maine hi apni dikkte bdhai mera kiya hua tune thik krna chaha tb bhi i tried to push you away. Chaiyam mai ianta hu tu mele she bohot naflat kalta hai na, kalega bhi, pal tune to mujhe aishe karze me
+Dal diya ki mai tele bina nahi jee paunga. Maine shab khalab kiya tune sudharna chaha maine kaldoya give up. Bhaiya bpl rhe the ki tele shath hai hi kyu chala kyu ni jata wo, shayad aaj bhagwanji ne shun li tele ache kalmo ki. Tujhe cheen le hai mele she pal chaiyam mele attack me
+Sos to
+Tu tha na. Maine shab khalab kala mai tele se bettel nahi tele she worsht hu, ishliye tadapne de mujhe tu mat aa chaiyam baah guliya ko tele
+Pe try kalle jeene de kyuki agal tune ye cheen liya to
+Mai mal jaunga, ni jee paunga. Hal
+Jagah tu dikhta hai tu maanega nahi baba pal tab bhi jab tu aya pata tha mujhe ki shab khalab hone wala hai pal pata nahi tujhe dekh ke acha lagla tha. Mele she buli lalki nahi hogi koi na anshika na avika na koi bhi nahi pal mai tele pe give up nahi kal shakta. Ek baal khud pe hum pe kalke dekha aul ab jaan nikal lahi hai. Pailo ke chaale feel nahi hole kyuki dald to dil
+Me hola hai na. Mat kannagudda maaf bash pichle shaal wali lajachi ki talha bash mujhe apni zindagu me lehne do. Block mt kanna pleashe. Mai mal jaunga.";
+}
+
+if(number==3){
+text="mujhe bhagwan ne jannat di thi baba, maine ushko apna paatal bana diya aul shayad ishi gam me mai humesha tujhe chup chyp ke 
+  dekha kalungaWhatever happens after today...
+
+mai terse pyar krna terpe try krna nahi chodhungi, behk gayi thi beech me tere past se, par ab nahi.
+
+❤️. ";
+}
+
+document.getElementById("message").innerHTML=text;
+document.getElementById("message").style.display="block";
+
+}
+
+
+function showPhoto(event){
+
+let image=document.getElementById("photo");
+image.src=URL.createObjectURL(event.target.files[0]);
+image.style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
